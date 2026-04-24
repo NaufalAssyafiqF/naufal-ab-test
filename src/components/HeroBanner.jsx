@@ -27,6 +27,15 @@ const HeroBanner = () => {
         };
         activateConfig();
     }, []);
+    
+    function datalayerCobaSekarang () {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+            event: 'coba_sekarang',
+        });
+        console.log("data layer coba sekarang terpush");
+        
+    }
 
     return (
         <>
@@ -51,6 +60,7 @@ const HeroBanner = () => {
                             <a
                                 href="#kontak"
                                 className="rounded-xl bg-blue-600 px-5 py-3 text-sm font-bold text-white hover:bg-blue-700"
+                                onClick={datalayerCobaSekarang}
                             >
                                 Coba Sekarang
                             </a>
